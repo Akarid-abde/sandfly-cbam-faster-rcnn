@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+/data/
+/runs/
+*.pt
+!results/runs/*/test_preds.pt
+*.zip
+kaggle.json
+.env

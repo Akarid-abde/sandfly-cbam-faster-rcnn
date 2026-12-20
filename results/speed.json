@@ -1,0 +1,50 @@
+{
+  "_device": "Tesla T4 (Kaggle), one session, batch size 1, Faster R-CNN with seed-2 weights",
+  "E1_baseline": {
+    "latency_ms": 122.81,
+    "fps": 8.14,
+    "params_M": 41.33,
+    "cbam_params_K": 0.0,
+    "gflops_800": 267.91
+  },
+  "E2_cbam": {
+    "latency_ms": 134.45,
+    "fps": 7.44,
+    "params_M": 42.03,
+    "cbam_params_K": 696.72,
+    "gflops_800": 267.92
+  },
+  "E3_focal": {
+    "latency_ms": 126.3,
+    "fps": 7.92,
+    "params_M": 41.33,
+    "cbam_params_K": 0.0,
+    "gflops_800": 267.91
+  },
+  "E4_adaptive": {
+    "latency_ms": 122.67,
+    "fps": 8.15,
+    "params_M": 41.33,
+    "cbam_params_K": 0.0,
+    "gflops_800": 267.91
+  },
+  "E5_full": {
+    "latency_ms": 126.76,
+    "fps": 7.89,
+    "params_M": 42.03,
+    "cbam_params_K": 696.72,
+    "gflops_800": 267.92
+  },
+  "yolov8s": {
+    "latency_ms": 26.67,
+    "fps": 37.49,
+    "params_M": 11.14,
+    "gflops_800": 44.77
+  },
+  "yolov8m": {
+    "latency_ms": 65.47,
+    "fps": 15.27,
+    "params_M": 25.86,
+    "gflops_800": 123.56
+  }
+}
