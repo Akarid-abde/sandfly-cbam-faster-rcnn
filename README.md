@@ -45,7 +45,7 @@ Classes (indices unchanged, labels renamed): `0 Wings (Ailes)`, `1 Cibarium`, `2
 ## Installation
 
 ```bash
-git clone https://github.com/USERNAME/sandfly-cbam-faster-rcnn
+git clone https://github.com/Akarid-abde/sandfly-cbam-faster-rcnn
 cd sandfly-cbam-faster-rcnn
 pip install -r requirements.txt
 ```
